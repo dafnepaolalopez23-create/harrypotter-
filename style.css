@@ -1,0 +1,577 @@
+
+/* 📩 Contacto */
+#contacto form {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+#contacto input,
+#contacto textarea,
+#contacto button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #FFD700;
+  border-radius: 8px;
+  background-color: #0d1b2a;
+  color: #FFD700;
+  font-size: 1em;
+  font-family: 'IM Fell English SC', serif;
+  transition: all 0.3s ease;
+}
+
+/* Estilo general para botones */
+#contacto button {
+  background-color: #FFD700;
+  color: #0d1b2a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#contacto button:hover {
+  background-color: #ffffff;
+  color: #000;
+}
+
+/* 🔴 Botón "Eliminar" personalizado */
+#contacto button.btn-eliminar {
+  background-color: #a83232;
+  color: #fff;
+  border: 1px solid #ff4c4c;
+}
+
+#contacto button.btn-eliminar:hover {
+  background-color: #ff4c4c;
+  color: #000;
+}
+
+/* 🟡 Botón "Boton" simple */
+#contacto button.btn-simple {
+  background-color: #333;
+  color: #FFD700;
+  border: 1px solid #FFD700;
+}
+
+#contacto button.btn-simple:hover {
+  background-color: #FFD700;
+  color: #0d1b2a;
+}
+
+/* 🌌 Fondo */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'IM Fell English SC', serif;
+  color: #FFD700;
+  position: relative;
+  overflow-x: hidden;
+  z-index: 0;
+  background-image: url('imagenes/0000.jfif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* 🪄 Menú mágico */
+nav {
+  background-color: rgba(8, 17, 29, 0.95);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+  border-bottom: 2px solid #FFD700;
+}
+
+.menu-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Cinzel Decorative', cursive;
+  font-size: 1.8em;
+  color: #FFD700;
+  user-select: none;
+}
+
+.menu-toggle {
+  font-size: 2em;
+  background: none;
+  border: none;
+  color: #FFD700;
+  cursor: pointer;
+  display: none;
+}
+
+ul.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+ul.nav-links li {
+  margin: 0 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #FFD700;
+  font-weight: bold;
+  font-size: 1.2em;
+  transition: all 0.4s ease;
+  font-family: 'Cinzel Decorative', cursive;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 12px #FFD700;
+  letter-spacing: 1px;
+}
+
+/* 🪄 Contenido */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px 30px;
+  position: relative;
+  z-index: 2;
+}
+
+section {
+  background: rgba(13, 27, 42, 0.85);
+  padding: 40px;
+  border-radius: 20px;
+  margin-bottom: 60px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.2);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  animation: aparecer 0.8s ease forwards;
+  opacity: 0;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1, h2 {
+  text-align: center;
+  text-shadow: 3px 3px 6px #000;
+  font-family: 'Cinzel Decorative', cursive;
+  margin-top: 60px;
+}
+
+h1 {
+  font-size: 3em;
+  border-bottom: 3px double #FFD700;
+  padding-bottom: 15px;
+}
+
+p, ul {
+  font-size: 1.3em;
+  line-height: 1.8;
+  text-shadow: 1px 1px 3px #000;
+}
+
+ul {
+  padding-left: 40px;
+}
+
+img {
+  display: block;
+  max-width: 90%;
+  height: auto;
+  margin: 40px auto;
+  border: 6px ridge #FFD700;
+  border-radius: 25px;
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.5);
+  transition: all 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 60px rgba(255, 215, 0, 0.9);
+}
+
+hr {
+  border: none;
+  border-top: 2px dashed #FFD700;
+  margin: 60px 0;
+}
+
+strong {
+  color: #ffeb3b;
+}
+
+em {
+  font-style: italic;
+  color: #ffc107;
+}
+
+/* 📱 Responsive */
+@media (max-width: 500px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  ul.nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: rgba(8, 17, 29, 0.95);
+    position: absolute;
+    top: 55px;
+    left: 0;
+    padding: 20px 0;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+  }
+
+  ul.nav-links.active {
+    display: flex;
+  }
+
+  ul.nav-links li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .container {
+    padding: 20px 15px;
+  }
+
+  #login,
+  #contacto form,
+  section {
+    padding: 20px;
+  }
+}
+
+/* 🎨 Variables para facilitar cambios */
+:root {
+  --gold: #FFD700;
+  --gold-shadow: rgba(255, 215, 0, 0.3);
+  --dark-blue: #0d1b2a;
+  --nav-bg: rgba(8, 17, 29, 0.95);
+  --overlay: rgba(0, 0, 0, 0.6);
+}
+/* 🪄 Estilo unificado para radio buttons */
+fieldset {
+  border: 1px solid rgba(255, 215, 0, 0.4);
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 25px;
+  background-color: rgba(13, 27, 42, 0.6);
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+
+fieldset legend {
+  font-family: 'Cinzel Decorative', cursive;
+  color: var(--gold);
+  font-size: 1.2em;
+  text-shadow: 0 0 5px #000;
+  padding: 0 8px;
+}
+
+fieldset label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-family: 'IM Fell English SC', serif;
+  font-size: 1.1em;
+  color: var(--gold);
+}
+
+fieldset label:hover {
+  background: rgba(255, 215, 0, 0.15);
+  color: #fff;
+  text-shadow: 0 0 5px var(--gold);
+}
+
+fieldset input[type="radio"] {
+  order: 2; /* punto a la derecha */
+  accent-color: var(--gold);
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+
+fieldset label span {
+  order: 1; /* texto a la izquierda */
+}
+
+/* Para que se vea bien en móvil también */
+@media (max-width: 500px) {
+  fieldset label {
+    padding: 10px;
+    font-size: 1em;
+  }
+  fieldset input[type="radio"] {
+    width: 16px;
+    height: 16px;
+  }
+}
+.tabla-personajes {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.tabla-personajes table {
+  border-collapse: collapse;
+  background-color: rgba(13, 27, 42, 0.85);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.4);
+  border: 2px solid var(--gold);
+  border-radius: 15px;
+  overflow: hidden;
+  width: 600px; /* o el ancho que prefieras */
+}
+
+.tabla-personajes th,
+.tabla-personajes td {
+  border: 1.5px solid var(--gold);
+  padding: 20px;
+  text-align: center;
+  font-family: 'IM Fell English SC', serif;
+  color: var(--gold);
+  font-size: 1.2em;
+  vertical-align: middle;
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+.tabla-personajes tr:hover {
+  background-color: rgba(255, 215, 0, 0.15);
+  transition: background-color 0.3s ease;
+}
+
+/* Imágenes iguales */
+.tabla-personajes img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 4px ridge var(--gold);
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+  transition: all 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+.tabla-personajes img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 45px rgba(255, 215, 0, 0.9);
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .tabla-personajes table {
+    width: 100%;
+  }
+
+  .tabla-personajes img {
+    width: 140px;
+    height: 140px;
+  }
+}
+/* 🪄 Tabla de Reliquias */
+.tabla-reliquias {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.tabla-reliquias table {
+  border-collapse: collapse;
+  background-color: rgba(13, 27, 42, 0.85);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.4);
+  border: 2px solid var(--gold);
+  border-radius: 15px;
+  overflow: hidden;
+  width: 90%;
+  max-width: 900px;
+  text-align: center;
+}
+
+.tabla-reliquias th {
+  border: 1.5px solid var(--gold);
+  padding: 15px;
+  font-size: 1.5em;
+  font-family: 'Cinzel Decorative', cursive;
+  color: var(--gold);
+  background-color: rgba(255, 215, 0, 0.1);
+  text-shadow: 0 0 6px #000;
+}
+
+.tabla-reliquias td {
+  border: 1.5px solid var(--gold);
+  padding: 20px;
+  color: var(--gold);
+  font-family: 'IM Fell English SC', serif;
+  font-size: 1.1em;
+  vertical-align: top;
+  background-color: rgba(0, 0, 0, 0.25);
+  transition: background-color 0.3s ease;
+}
+
+.tabla-reliquias tr:hover td {
+  background-color: rgba(255, 215, 0, 0.1);
+}
+
+/* 📸 Imágenes iguales */
+.tabla-reliquias img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  margin: 15px auto 0;
+  border: 4px ridge var(--gold);
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tabla-reliquias img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 45px rgba(255, 215, 0, 0.9);
+}
+
+/* 📱 Responsive */
+@media (max-width: 750px) {
+  .tabla-reliquias table,
+  .tabla-reliquias tr,
+  .tabla-reliquias td,
+  .tabla-reliquias th {
+    display: block;
+    width: 100%;
+  }
+
+  .tabla-reliquias th {
+    border-bottom: none;
+  }
+
+  .tabla-reliquias td {
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--gold);
+  }
+
+  .tabla-reliquias img {
+    width: 160px;
+    height: 160px;
+  }
+}
+/* 🐾 Tabla de Mascotas */
+.tabla-mascotas {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.tabla-mascotas table {
+  border-collapse: collapse;
+  background-color: rgba(13, 27, 42, 0.85);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.4);
+  border: 2px solid var(--gold);
+  border-radius: 15px;
+  overflow: hidden;
+  width: 90%;
+  max-width: 900px;
+  text-align: center;
+}
+
+.tabla-mascotas td {
+  border: 1.5px solid var(--gold);
+  padding: 20px;
+  color: var(--gold);
+  font-family: 'IM Fell English SC', serif;
+  font-size: 1.1em;
+  vertical-align: middle;
+  background-color: rgba(0, 0, 0, 0.25);
+  transition: background-color 0.3s ease;
+}
+
+.tabla-mascotas tr:hover td {
+  background-color: rgba(255, 215, 0, 0.1);
+}
+
+.tabla-mascotas .col-principal {
+  font-weight: bold;
+  font-size: 1.2em;
+  background-color: rgba(255, 215, 0, 0.08);
+}
+
+/* 📸 Imágenes iguales */
+.tabla-mascotas img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  margin: 15px auto 0;
+  border: 4px ridge var(--gold);
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tabla-mascotas img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 45px rgba(255, 215, 0, 0.9);
+}
+
+/* 📱 Responsive */
+@media (max-width: 750px) {
+  .tabla-mascotas table,
+  .tabla-mascotas tr,
+  .tabla-mascotas td {
+    display: block;
+    width: 100%;
+  }
+
+  .tabla-mascotas td {
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--gold);
+  }
+
+  .tabla-mascotas img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .tabla-mascotas .col-principal {
+    font-size: 1.1em;
+    text-align: center;
+  }
+}
